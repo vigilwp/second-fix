@@ -1,0 +1,6 @@
+// First-day text of the entries that table.json needs and that cache/history.json does not have yet (NVD change history, one question every 6.6 seconds).
+import fs from 'fs';
+const f = 'cache/history.json', o = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}; const t = JSON.parse(fs.readFileSync('table.json', 'utf8')), hand = JSON.parse(fs.readFileSync('by-hand.json', 'utf8'));
+const ids = [...new Set([...t.filter((r) => r.kind === 'A').map((r) => r.earlier).concat(t.filter((r) => r.kind === 'B' || r.kind === 'A').filter((r) => r.slug).map((r) => r.id)), ...Object.values(hand).map((h) => h.firstSeen)])].filter((x) => x && !o[x]); console.log('to ask', ids.length);
+for (const id of ids) for (let n = 0; n < 4; n++) { const r = await fetch('https://services.nvd.nist.gov/rest/json/cvehistory/2.0?cveId=' + id, { headers: { 'User-Agent': 'public-register-research/1.0' }, signal: AbortSignal.timeout(60000) }).catch(() => null); await new Promise((s) => setTimeout(s, 6600)); if (r?.ok) { o[id] = (await r.json()).cveChanges.map((c) => ({ d: c.change.created, e: c.change.eventName, x: (c.change.details || []).filter((q) => /description/i.test(q.type)).map((q) => ({ a: q.action, old: q.oldValue, nw: q.newValue })) })); fs.writeFileSync(f, JSON.stringify(o)); break; } }
+console.log('done', Object.keys(o).length);

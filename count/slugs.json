@@ -1,0 +1,188 @@
+{
+ "CVE-2023-7029": {
+  "slug": "maxbuttons",
+  "type": "plugin",
+  "how": "same name",
+  "product": "MaxButtons – Create buttons"
+ },
+ "CVE-2024-0248": {
+  "slug": "eazydocs",
+  "type": "plugin",
+  "how": "same name",
+  "product": "EazyDocs"
+ },
+ "CVE-2024-1538": {
+  "slug": "wp-file-manager",
+  "type": "plugin",
+  "how": "by hand",
+  "product": ""
+ },
+ "CVE-2024-3249": {
+  "slug": "zita-site-library",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Zita Site Library for Elementor"
+ },
+ "CVE-2024-3895": {
+  "slug": "wp-datepicker",
+  "type": "plugin",
+  "how": "same name",
+  "product": "WP Datepicker"
+ },
+ "CVE-2024-5855": {
+  "slug": "media-hygiene",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Media Hygiene: Remove or Delete Unused Images and More!"
+ },
+ "CVE-2024-9061": {
+  "slug": "wp-popup-builder",
+  "type": "plugin",
+  "how": "same name",
+  "product": "WP Popup Builder – Popup Forms and Marketing Lead Generation"
+ },
+ "CVE-2024-10520": {
+  "slug": "wedevs-project-manager",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Project Manager – AI Powered Project Management, Task Management, Kanban Board & Time Tracker"
+ },
+ "CVE-2024-12877": {
+  "slug": "give",
+  "type": "plugin",
+  "how": "same name",
+  "product": "GiveWP – Donation Plugin and Fundraising Platform"
+ },
+ "CVE-2024-13427": {
+  "slug": "pagelayer",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Page Builder: Pagelayer – Drag and Drop website builder"
+ },
+ "CVE-2024-13509": {
+  "slug": "ws-form",
+  "type": "plugin",
+  "how": "same name",
+  "product": "WS Form LITE – Drag & Drop Contact Form Builder"
+ },
+ "CVE-2025-1437": {
+  "slug": "advanced-iframe",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Advanced iFrame"
+ },
+ "CVE-2025-7400": {
+  "slug": "featured-image-from-url",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Featured Image from URL (FIFU)"
+ },
+ "CVE-2025-12499": {
+  "slug": "widget-google-reviews",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Rich Showcase for Google Reviews"
+ },
+ "CVE-2025-13673": {
+  "slug": "tutor",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Tutor LMS – eLearning and online course solution"
+ },
+ "CVE-2025-15691": {
+  "slug": "wpfunnels",
+  "type": "plugin",
+  "how": "same name",
+  "product": "WPFunnels"
+ },
+ "CVE-2026-0867": {
+  "slug": "essential-widgets",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Essential Widgets"
+ },
+ "CVE-2026-1927": {
+  "slug": "greenshift-animation-and-page-builder-blocks",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Greenshift – animation and page builder blocks"
+ },
+ "CVE-2026-2594": {
+  "slug": "smart-custom-fields",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Smart Custom Fields"
+ },
+ "CVE-2026-16620": {
+  "slug": "wpc-name-your-price",
+  "type": "plugin",
+  "how": "same name",
+  "product": "WPC Name Your Price for WooCommerce"
+ },
+ "CVE-2026-84098": {
+  "slug": "directorist",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Directorist: AI-Powered Business Directory, Listings & Classified Ads"
+ },
+ "CVE-2026-85017": {
+  "slug": "unlimited-elements-for-elementor",
+  "type": "plugin",
+  "how": "same name",
+  "product": "Unlimited Elements For Elementor"
+ },
+ "CVE-2026-111067": {
+  "slug": "updraftplus",
+  "type": "plugin",
+  "how": "same name",
+  "product": "UpdraftPlus: WP Backup & Migration Plugin"
+ },
+ "CVE-2024-5309": {
+  "slug": "form-vibes",
+  "type": "plugin",
+  "how": "by hand",
+  "product": ""
+ },
+ "CVE-2024-9946": {
+  "slug": "super-socializer",
+  "type": "plugin",
+  "how": "by hand",
+  "product": ""
+ },
+ "CVE-2024-10326": {
+  "slug": "rometheme-for-elementor",
+  "type": "plugin",
+  "how": "by hand",
+  "product": ""
+ },
+ "CVE-2025-10162": {
+  "slug": "admin-and-client-message-after-order-for-woocommerce",
+  "type": "plugin",
+  "how": "by hand",
+  "product": ""
+ },
+ "CVE-2025-11924": {
+  "slug": "ninja-forms",
+  "type": "plugin",
+  "how": "by hand",
+  "product": ""
+ },
+ "CVE-2026-16253": {
+  "slug": "boldgrid-backup",
+  "type": "plugin",
+  "how": "by hand",
+  "product": ""
+ },
+ "CVE-2026-110808": {
+  "slug": "essential-addons-for-elementor-lite",
+  "type": "plugin",
+  "how": "by hand",
+  "product": ""
+ },
+ "CVE-2024-8943": {
+  "slug": "latepoint",
+  "type": "plugin",
+  "how": "by hand",
+  "product": ""
+ }
+}

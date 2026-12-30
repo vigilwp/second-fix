@@ -1,0 +1,102 @@
+{
+ "CVE-2026-111067": {
+  "off": "Two registers contradict each other. WPScan: complete in 1.26.10. Wordfence (CVE-2026-108761): free versions up to 1.26.15 open, so complete in 1.26.16. The gap would be 1 or 34 days."
+ },
+ "CVE-2024-9061": {
+  "off": "The entry says that the first fix 'effectively prevented access to the affected function'. The hole was closed in practice."
+ },
+ "CVE-2024-6010": {
+  "off": "The first fix is a version of the free edition, the open range is the paid edition."
+ },
+ "CVE-2026-148666": {
+  "off": "The public texts don't make clear which version is the complete one."
+ },
+ "CVE-2026-3178": {
+  "failed": "1.31.0",
+  "why": "The entry says 'partially patched in versions 1.30.3 and 1.32.1'. 1.30.3 changed only a counter and the readme (all files compared). The first change against this hole is 1.31.0 (change log 'Fixed stored XSS attack', revision 3438261). Same hole, first announced as CVE-2025-15283: same parameter, open up to 1.30.3.",
+  "firstSeen": "CVE-2025-15283"
+ },
+ "CVE-2026-15296": {
+  "one": {
+   "version": "3.6.6",
+   "day": "2024-10-23",
+   "rev": 3174286
+  },
+  "two": {
+   "version": "3.7.1",
+   "day": "2025-01-23",
+   "rev": 3227483
+  },
+  "why": "The description file names versions that have no folder (3.2, 3.7.0). In that case WordPress.org delivers the trunk folder itself, so the day of the commit that carries the fix counts. Both commits are linked in the register entries."
+ },
+ "CVE-2023-30784": {
+  "text": "Auth. (contributor+) Stored Cross-Site Scripting (XSS) vulnerability in Kaya Studio Kaya QR Code Generator plugin <= 1.5.2 versions.",
+  "why": "Read from the CVE record on December 30, 2026; the US register keeps no change of its text."
+ },
+ "CVE-2025-1437": {
+  "one": {
+   "version": "2025.0",
+   "day": "2025-03-13",
+   "rev": 3255604
+  },
+  "why": "The first text (2025-03-26) called 2024.5 itself open ('up to, and including, 2024.5') and linked the change of 2025.0. So 2025.0 is the version that was announced as the fix. Today's text names 2024.5 as the partial fix; read that way the gap would be 314 days."
+ },
+ "CVE-2026-118057": {
+  "firstSeen": "CVE-2024-22163",
+  "why": "Same hole, first announced as CVE-2024-22163 ('Update to 18.5.8'). The change in 18.5.8 is the one that the later entry calls a prior partial fix."
+ },
+ "CVE-2026-136240": {
+  "firstSeen": "CVE-2026-109220",
+  "why": "Same hole, first announced as CVE-2026-109220. The plugin's change log for 7.2.1 says 'incomplete fix of CVE-2026-109220'."
+ },
+ "CVE-2026-103883": {
+  "firstSeen": "CVE-2026-15303",
+  "why": "Same hole, first announced as CVE-2026-15303 (same function, up to 2.27.0). The change log of 2.29.0 says that CVE-2026-15303 is fixed."
+ },
+ "CVE-2026-4060": {
+  "firstSeen": "CVE-2026-2416",
+  "why": "Same hole, first announced as CVE-2026-2416: same place (the 'sort' parameter), open up to 1.13.17. The later entry says that the filter added in 1.13.18 covers only one of several ways."
+ },
+ "CVE-2026-2996": {
+  "note": "Perhaps the same hole as CVE-2026-32457, announced three days before the complete version. No text says so, so the case stays where it is."
+ },
+ "CVE-2026-2052": {
+  "note": "Perhaps the same hole as CVE-2026-27984, announced on 2026-03-05. Not provable, so the case stays where it is."
+ },
+ "CVE-2026-7693": {
+  "note": "The entry contradicts itself: open up to 2.1.5.1 in words, up to 2.1.1 in its formal range. The code supports the words. By the range it would be 818 days."
+ },
+ "CVE-2024-10792": {
+  "note": "The entry contradicts itself: 3.5.5 in words, 3.5.6 in its range. The range counts, and the linked change supports it."
+ },
+ "CVE-2024-6482": {
+  "note": "Open in 1.7.40 to 1.7.49 only together with the paid edition."
+ },
+ "CVE-2025-13673": {
+  "note": "Two partial fixes (3.9.4 and 3.9.6). The clock starts at the first."
+ },
+ "CVE-2024-3807": {
+  "type": "theme"
+ },
+ "CVE-2025-4601": {
+  "type": "theme"
+ },
+ "CVE-2025-5393": {
+  "type": "theme"
+ },
+ "CVE-2024-13858": {
+  "note": "Three entries about one and the same update."
+ },
+ "CVE-2024-13859": {
+  "note": "Three entries about one and the same update."
+ },
+ "CVE-2024-13860": {
+  "note": "Three entries about one and the same update."
+ },
+ "CVE-2026-1336": {
+  "note": "Perhaps the same hole as CVE-2026-25338, announced four days before the complete version. Not provable, so the case stays where it is."
+ },
+ "CVE-2024-10326": {
+  "note": "Perhaps the same hole as CVE-2025-24743, announced three days before the complete version. Not provable, so the case stays where it is."
+ }
+}

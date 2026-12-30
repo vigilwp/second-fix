@@ -1,0 +1,2442 @@
+[
+ {
+  "id": "CVE-2021-25117",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "Plain missing sanitising of postratings_image before 1.86.1; no earlier fix is mentioned.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2023-1604",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.6.8",
+  "cause": "not stated",
+  "reason": "CVE-2023-1602 is only mentioned for the script content ('as detailed in'); no earlier fix is spoken of.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2023-6738",
+  "kind": "R",
+  "earlier": "",
+  "failedFix": "1.7.7",
+  "lastOpen": "1.7.8",
+  "cause": "other",
+  "reason": "\"appears to be a reintroduction of a vulnerability patched in version 1.7.7\"; no CVE number of the earlier hole is given.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2023-7029",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "9.7.6",
+  "lastOpen": "9.7.6",
+  "cause": "not stated",
+  "reason": "Open up to and including 9.7.6 and \"partially fixed in version 9.7.6\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2023-7337",
+  "kind": "A",
+  "earlier": "CVE-2023-50839",
+  "failedFix": "",
+  "lastOpen": "2.8.2",
+  "cause": "one place of several repaired",
+  "reason": "'in version 2.8.2 due to an incomplete fix for CVE-2023-50839 where a second sink was left'; the text does not expressly say which version brought that fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-0248",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.3.9",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"The issue was partially fixed in 2.3.9\" and open before 2.4.0; the entry also has an R side, because 2.3.8 re-introduced CVE-2023-6029.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-0869",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "6.1.0",
+  "cause": "not stated",
+  "reason": "CVE-2024-33569 is only called a duplicate; \"insufficient check\" is the hole itself, not a fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-1042",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "3.1.9",
+  "cause": "not stated",
+  "reason": "CVE-2024-1041 is a consequence 'tracked separately'; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-1058",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.58.3",
+  "lastOpen": "1.58.3",
+  "cause": "not stated",
+  "reason": "\"1.58.3 offers a partial fix\", open up to and including 1.58.3.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-1412",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.11.25",
+  "lastOpen": "1.11.26",
+  "cause": "not stated",
+  "reason": "\"Partially patched in 1.11.25, but could still potentially be exploited\"; open up to and including 1.11.26.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-1538",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "7.2.4",
+  "lastOpen": "7.2.4",
+  "cause": "not stated",
+  "reason": "'partially patched in version 7.2.4, and fully patched in 7.2.5'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-1852",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.4.9.2",
+  "lastOpen": "3.4.9.2",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 3.4.9.2, and was fully patched in 3.4.9.3\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-2508",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.8.4.4",
+  "lastOpen": "2.8.4.4",
+  "cause": "not stated",
+  "reason": "\"Version 2.8.4.4 contains a partial fix\" and is still in the open range.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-2772",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "5.1.13",
+  "cause": "not stated",
+  "reason": "Only 'can be chained with CVE-2024-2771'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-3249",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.6.2",
+  "lastOpen": "1.6.2",
+  "cause": "not stated",
+  "reason": "\"This vulnerability was partially fixed in version 1.6.2\", open up to and including 1.6.2.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-3807",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "7.1.0",
+  "lastOpen": "7.1.0",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 7.1.0 and fully patched in version 7.1.1\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-3895",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.0.9",
+  "lastOpen": "2.1.0",
+  "cause": "not stated",
+  "reason": "'partially patched in 2.0.9 and 2.1.0, and fully patched in 2.1.1'; the first partial fix is given.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-4039",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.2.10",
+  "lastOpen": "1.2.10",
+  "cause": "not stated",
+  "reason": "\"A partial patch was released in 1.2.10, and a complete patch was released in 1.2.11\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-4157",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "5.1.15",
+  "cause": "not stated",
+  "reason": "Only \"chained with CVE-2024-2771\"; no failed fix is described.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-4442",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "9.9",
+  "lastOpen": "9.9",
+  "cause": "not stated",
+  "reason": "'partially patched in 9.9, and sufficiently patched in 10.0'; the range says up to 9.8, but 9.9 was only partly patched; CVE-2024-37231 is only called a duplicate.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-5053",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "5.1.18",
+  "cause": "not stated",
+  "reason": "\"insufficient capability check\" describes a weak check, not a failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-5309",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.4.12",
+  "lastOpen": "1.4.12",
+  "cause": "not stated",
+  "reason": "Open up to and including 1.4.12 and \"partially fixed in version 1.4.12\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-5416",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.23.2",
+  "lastOpen": "3.23.4",
+  "cause": "not stated",
+  "reason": "'up to, and including, 3.23.4' and 'partially patched in version 3.23.2'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-5628",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.11.9",
+  "lastOpen": "3.11.9",
+  "cause": "one place of several repaired",
+  "reason": "\"partially fixed in 3.11.9. Additional hardening for alternate attack vectors was added to version 3.11.10\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-5855",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.0.1",
+  "lastOpen": "3.0.1",
+  "cause": "other",
+  "reason": "\"A nonce check was added in version 3.0.1, however, it wasn't until version 3.0.2 that a capability check was added\"; the word partial is not used, but the sense is a partial fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-5945",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.3",
+  "lastOpen": "4.3",
+  "cause": "not stated",
+  "reason": "'A bypass to the patch in version 4.3 was discovered and fixed completely in version 4.4'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-6000",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.19.20",
+  "lastOpen": "1.19.20",
+  "cause": "not stated",
+  "reason": "\"partially patched in 1.19.20, and fully patched in 1.19.21\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-6010",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.2.17",
+  "lastOpen": "3.2.1",
+  "cause": "not stated",
+  "reason": "\"Partially patched with the release of Cost Calculator Builder version 3.2.17\"; note that 3.2.17 is the free plugin while the open range up to 3.2.1 is the PRO plugin.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-6155",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "8.9.9",
+  "lastOpen": "9.0.0",
+  "cause": "not stated",
+  "reason": "'partially patched in version 8.9.9 and fully patched in version 9.0.1'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-6340",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.10.36",
+  "lastOpen": "4.10.36",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 4.10.36 and fully patched in version 4.10.37\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-6397",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "0.1.0.44",
+  "lastOpen": "0.1.0.44",
+  "cause": "other",
+  "reason": "\"Partially fixed in 0.1.0.44, but was still exploitable via Cross-Site Request Forgery\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-6482",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.7.40",
+  "lastOpen": "1.7.49",
+  "cause": "not stated",
+  "reason": "'partially patched in version 1.7.40'; still exploitable with the pro plugin in 1.7.40 - 1.7.49.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-6567",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "5.8001",
+  "cause": "not stated",
+  "reason": "The test files were removed but the version number was not raised (\"inadequately patched in the same version\"); that is a delivery problem, not a fix that left the hole open, so in doubt N.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-6715",
+  "kind": "R",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"Re-introduced a previously fixed security issue\" in v3.1.39; no CVE number of the earlier hole is given.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-6756",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "5.3.14",
+  "cause": "not stated",
+  "reason": "CVE-2024-6754 is only used together with this hole; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-7094",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.8.6",
+  "lastOpen": "2.8.6",
+  "cause": "other",
+  "reason": "\"partially patched in 2.8.6 when the code injection issue was resolved, and fully patched in 2.8.7 when the missing authorization\" was added; CVE-2024-43274 is only called a duplicate.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-7514",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.3.8",
+  "lastOpen": "2.3.7",
+  "cause": "not stated",
+  "reason": "\"Partially fixed in version 2.3.8 and fully fixed in 2.3.9\"; the stated range ends at 2.3.7, although the last sentence means 2.3.8 was still partly open.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-7568",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.5",
+  "cause": "not stated",
+  "reason": "CVE-2024-7864 only 'appears to be a duplicate'; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-7781",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.7.5",
+  "lastOpen": "4.7.5",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 4.7.5, and fully patched in version 4.7.8\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-8326",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "241114",
+  "lastOpen": "241114",
+  "cause": "not stated",
+  "reason": "Open up to and including 241114 and \"partially patched in version 241114\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-8350",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "6.1.0.1",
+  "cause": "not stated",
+  "reason": "Only combined: 'allows them to leverage CVE-2024-8349'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-8353",
+  "kind": "A",
+  "earlier": "CVE-2024-5932",
+  "failedFix": "",
+  "lastOpen": "3.16.1",
+  "cause": "check on the wrong value or at the wrong moment",
+  "reason": "\"essentially the same vulnerability as CVE-2024-5932\", but stripslashes_deep \"allows the is_serialized check to be bypassed\"; also fits B, since it was \"mostly patched in 3.16.1\" with more in 3.16.2; the version of the earlier fix is not named.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-8433",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.1.0",
+  "lastOpen": "1.1.0",
+  "cause": "other",
+  "reason": "\"Partially fixed in 1.1.0 due to the missing authorization protection that was added\"; the escaping was still missing.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-8494",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.24.4",
+  "lastOpen": "3.25.10",
+  "cause": "not stated",
+  "reason": "'up to, and including, 3.25.10' and 'partially patched in version 3.24.4'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-8943",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "5.0.12",
+  "lastOpen": "5.0.12",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 5.0.12 and fully patched in version 5.0.13\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-9061",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.3.5",
+  "lastOpen": "1.3.5",
+  "cause": "other",
+  "reason": "\"Partially fixed in version 1.3.5 with a nonce check\"; 1.3.6 brought the correct authorization check.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-9223",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.3.5",
+  "lastOpen": "1.3.5",
+  "cause": "not stated",
+  "reason": "'up to, and including, 1.3.5' and 'partially patched in version 1.3.5'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-9347",
+  "kind": "R",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "3.0.9",
+  "cause": "other",
+  "reason": "\"this fix was reverted in version 3.0.11 and later fixed again in version 3.0.13\"; the version of the first fix is not named.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-9511",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.2.82",
+  "lastOpen": "2.2.82",
+  "cause": "not stated",
+  "reason": "Open up to and including 2.2.82 and \"partially patched in version 2.2.82\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-9658",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "93.0.0",
+  "cause": "not stated",
+  "reason": "'still vulnerable' after no response from the maker; no earlier fix is mentioned.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-9669",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.8.5",
+  "lastOpen": "1.8.5",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 1.8.5\", open up to and including 1.8.5.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-9946",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "7.13.68",
+  "lastOpen": "7.13.68",
+  "cause": "not stated",
+  "reason": "Open up to and including 7.13.68 and \"partially patched in version 7.13.68\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-10002",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.0.0.2905",
+  "lastOpen": "3.0.0.2905",
+  "cause": "not stated",
+  "reason": "'partially patched in version 3.0.0.2905 and fully patched in version 3.0.0.2906'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-10124",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.1.1",
+  "lastOpen": "1.1.1",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 1.1.1\", open up to and including 1.1.1.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-10326",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.5.3",
+  "lastOpen": "1.5.3",
+  "cause": "not stated",
+  "reason": "Open up to and including 1.5.3 and \"partially fixed in version 1.5.3\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-10520",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.6.14",
+  "lastOpen": "2.6.14",
+  "cause": "not stated",
+  "reason": "Vulnerable 'in version 2.6.14'; 'Version 2.6.14 implemented a partial fix for this vulnerability'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-10552",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.14.25",
+  "lastOpen": "3.14.26",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 3.14.25\", open up to and including 3.14.26.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-10792",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.5.4",
+  "lastOpen": "3.5.5",
+  "cause": "not stated",
+  "reason": "\"Partially patched in 3.5.4 and fully patched in 3.5.5\"; the entry contradicts itself, because its open range includes 3.5.5.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-10909",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.4.8",
+  "lastOpen": "1.4.8",
+  "cause": "not stated",
+  "reason": "The register says 'partially fixed in version 1.4.8', and its range ends at 1.4.7. Under rule 4, 1.4.8 counts as the last open version.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-11731",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.10.8",
+  "lastOpen": "3.10.7",
+  "cause": "not stated",
+  "reason": "\"partially fixed in version 3.10.8\"; the entry gives 3.10.7 as last open version although 3.10.8 was only a partial fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-11917",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.8.4",
+  "lastOpen": "2.9.2",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 2.8.4\" and open up to and including 2.9.2.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-11977",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "5.4.10.1",
+  "lastOpen": "5.4.10.1",
+  "cause": "not stated",
+  "reason": "'only partially patched in version 5.4.10.1, and fully patched in 5.4.10.2'; the range itself says up to 5.4.10.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-12296",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.4",
+  "lastOpen": "2.4",
+  "cause": "not stated",
+  "reason": "\"partially fixed in version 2.4\", open up to and including 2.4.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-12544",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.12.17",
+  "cause": "not stated",
+  "reason": "\"Still vulnerable to Cross-Site Request Forgery as of 1.12.20\" names a remaining other weakness, but no fix is called partial or incomplete; doubtful, so N.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-12635",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.2.0",
+  "lastOpen": "2.2.0",
+  "cause": "not stated",
+  "reason": "'up to, and including, 2.2.0' and 'partially patched in version 2.2.0'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-12877",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.19.3",
+  "lastOpen": "3.19.2",
+  "cause": "not stated",
+  "reason": "\"only partially patched in 3.19.3, a fully sufficient patch was not released until 3.19.4\"; the entry deliberately stays at 3.19.2 as last affected version.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13418",
+  "kind": "C",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"The issue, while partially patched, is still vulnerable\"; neither a CVE number nor a version of that fix is named.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13419",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "'the issue is still vulnerable' after reporting; no earlier fix is mentioned.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13420",
+  "kind": "C",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"the issues, while partially patched, are still vulnerable\"; neither a version nor a CVE number is named (\"in various versions\").",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13427",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.9.9",
+  "lastOpen": "2.0.0",
+  "cause": "not stated",
+  "reason": "\"Partially fixed in version 1.9.9 and completely fixed in version 2.0.1\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13446",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.2.5",
+  "lastOpen": "3.2.5",
+  "cause": "not stated",
+  "reason": "'up to, and including, 3.2.5' and 'partially fixed in version 3.2.5'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13451",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.17.5",
+  "lastOpen": "2.17.4",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 2.17.5\"; the entry gives 2.17.4 as last open version although 2.17.5 was only a partial fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13509",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.10.13",
+  "lastOpen": "1.10.13",
+  "cause": "not stated",
+  "reason": "\"Partially fixed in 1.10.13 and completely fixed in 1.10.14\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13567",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "6.3.1",
+  "lastOpen": "6.3.1",
+  "cause": "not stated",
+  "reason": "'up to, and including, 6.3.1' and 'partially patched in version 6.3.1'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13604",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.7.3.2",
+  "lastOpen": "1.7.4",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 1.7.3.2\", open up to and including 1.7.4.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13613",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.3.3",
+  "lastOpen": "3.3.3",
+  "cause": "not stated",
+  "reason": "Open up to and including 3.3.3 and \"partially patched in version 3.3.3\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13699",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.8.5",
+  "lastOpen": "1.8.7",
+  "cause": "not stated",
+  "reason": "'partially patched in versions 1.8.5, 1.8.6, and 1.8.7'; the first partial fix is given.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13816",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.3.5",
+  "lastOpen": "2.3.6",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 2.3.5\", open up to and including 2.3.6.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13858",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.8.41",
+  "lastOpen": "2.8.50",
+  "cause": "not stated",
+  "reason": "\"Partially patched in the BuddyBoss Platform plugin in version 2.8.41\"; the Platform plugin is open up to and including 2.8.50 (the theme up to 2.8.41).",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13859",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.8.41",
+  "lastOpen": "2.8.50",
+  "cause": "not stated",
+  "reason": "'up to, and including, 2.8.50' and 'partially patched in version 2.8.41'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13860",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.8.41",
+  "lastOpen": "2.8.50",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 2.8.41\", open up to and including 2.8.50.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2024-13910",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.36",
+  "lastOpen": "2.35",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 2.36\"; the stated range ends at 2.35, although a partial patch means 2.36 was still partly open.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-0916",
+  "kind": "R",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "2.6.2",
+  "cause": "other",
+  "reason": "\"initially patched in version 2.4.8 and was reintroduced in version 2.4.9 with the removal of the wp_kses_post()\" function: a working fix was undone. Reader 2's failedFix 2.4.8 is wrong because only \"2.4.9 to 2.6.2\" are vulnerable, so 2.4.8 was neither a failed nor a partial fix; the cause is given (protection removed), hence 'other'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-1261",
+  "kind": "A",
+  "earlier": "CVE-2024-3307",
+  "failedFix": "",
+  "lastOpen": "2.8.2",
+  "cause": "not stated",
+  "reason": "\"This vulnerability exists due to an incomplete fix for CVE-2024-3307\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-1437",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2024.5",
+  "lastOpen": "2025.2",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 2024.5, and later improved in version 2025.3\"; open up to and including 2025.2.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-1802",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.8.3",
+  "lastOpen": "2.8.3",
+  "cause": "not stated",
+  "reason": "'up to, and including, 2.8.3' and 'partially patched in version 2.8.3'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-2007",
+  "kind": "R",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "7.19",
+  "cause": "other",
+  "reason": "\"this vulnerability was reintroduced in 7.20, and subsequently patched again in 7.20.1\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-2008",
+  "kind": "R",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "7.20",
+  "cause": "not stated",
+  "reason": "\"Reintroduced in 7.20, and subsequently patched again in 7.20.1\"; the first open range ended at 7.19.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-2225",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.6.9",
+  "lastOpen": "1.6.9",
+  "cause": "not stated",
+  "reason": "'up to, and including, 1.6.9' and 'partially patched in version 1.6.9'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-2314",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.13.6",
+  "lastOpen": "3.13.5",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 3.13.6 of the plugin, and fully patched in 3.13.7\"; the entry gives 3.13.5 as last open version.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-2485",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.3.8.8",
+  "lastOpen": "1.3.8.7",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 1.3.8.8\"; the stated range ends at 1.3.8.7, although a partial patch means 1.3.8.8 was still partly open.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-2798",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "5.4.21",
+  "cause": "not stated",
+  "reason": "Only 'can be combined with CVE-2025-2797'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-3103",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.4",
+  "lastOpen": "2.4",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 2.4\", open up to and including 2.4.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-3302",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "7.1.0.0",
+  "lastOpen": "7.1.0.16",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 7.1.0.0\" and open up to and including 7.1.0.16.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-3438",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.17.3",
+  "lastOpen": "4.17.4",
+  "cause": "not stated",
+  "reason": "'up to, and including, 4.17.4' and 'partially patched in version 4.17.3'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-3527",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.9.6",
+  "lastOpen": "4.9.6",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 4.9.6\", open up to and including 4.9.6.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-3610",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "2.1.2",
+  "cause": "not stated",
+  "reason": "Only \"can be combined with CVE-2025-3609\"; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-3919",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.4.3",
+  "lastOpen": "2.4.3",
+  "cause": "not stated",
+  "reason": "'partially fixed in version 2.4.3 and fully fixed in version 2.4.4'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-4101",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.2.22",
+  "lastOpen": "4.2.22",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 4.2.22\", open up to and including 4.2.22.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-4102",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.9.1",
+  "lastOpen": "2.9.1",
+  "cause": "not stated",
+  "reason": "Open up to and including 2.9.1 and \"partially patched in version 2.9.1\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-4601",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.4.0",
+  "lastOpen": "4.4.0",
+  "cause": "not stated",
+  "reason": "'partially patched in version 4.4.0, and fully patched in version 4.4.1'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-4691",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.3.18",
+  "lastOpen": "1.3.21",
+  "cause": "not stated",
+  "reason": "\"partially patched in versions 1.3.18 and 1.3.21\"; two partial fixes, the first one is entered.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-4799",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.68.10",
+  "cause": "not stated",
+  "reason": "Only \"can be paired with CVE-2025-4798\"; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-4828",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "3.8.0",
+  "cause": "not stated",
+  "reason": "Only chained: 'can leverage CVE-2025-4855' to exploit it without login.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-4855",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "3.8.0",
+  "cause": "not stated",
+  "reason": "Hardcoded secrets that can be used \"to exploit CVE-2025-4828\"; two holes chained, no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-5061",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.9.29",
+  "lastOpen": "3.9.29",
+  "cause": "not stated",
+  "reason": "Open up to and including 3.9.29 and \"partially patched in version 3.9.29\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-5116",
+  "kind": "A",
+  "earlier": "CVE-2025-31835",
+  "failedFix": "",
+  "lastOpen": "5.3.1",
+  "cause": "not stated",
+  "reason": "'This issue is due to an incomplete patch for CVE-2025-31835'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-5275",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.8.6.1",
+  "lastOpen": "1.8.6.1",
+  "cause": "not stated",
+  "reason": "\"partially fixed in version 1.8.6.1 and fully fixed in version 1.8.6.2\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-5393",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "7.8.5",
+  "lastOpen": "7.8.5",
+  "cause": "not stated",
+  "reason": "\"Partially patched in 7.8.5\" and fully addressed in 7.8.7.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-5396",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "2.0.0",
+  "cause": "not stated",
+  "reason": "Only 'can be chained with CVE-2025-5394'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-5692",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "3.1",
+  "cause": "not stated",
+  "reason": "CVE-2025-47690 is only named to say which function belongs to which number; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-5746",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.7.1",
+  "cause": "not stated",
+  "reason": "CVE-2025-49885 \"may be a duplicate of this\"; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-6042",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.4.0",
+  "cause": "not stated",
+  "reason": "Only 'leveraged together with CVE-2025-6038'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-7046",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.2.0",
+  "lastOpen": "3.2.0",
+  "cause": "not stated",
+  "reason": "\"partially fixed in version 3.2.0 and fully fixed in version 3.2.1\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-7369",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "7.4.2",
+  "cause": "not stated",
+  "reason": "Only \"in combination with CVE-2025-7354\"; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-7400",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "5.2.2",
+  "lastOpen": "5.2.7",
+  "cause": "not stated",
+  "reason": "'up to, and including, 5.2.7' and 'partially fixed in version 5.2.2'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-9353",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "7.6.9",
+  "lastOpen": "7.6.9",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 7.6.9\", open up to and including 7.6.9.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-10162",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "14",
+  "lastOpen": "15.1",
+  "cause": "not stated",
+  "reason": "\"The fix released in version 14 was incomplete and no fixed version is available\"; open through 15.1.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-10493",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.3.4",
+  "lastOpen": "1.3.5",
+  "cause": "not stated",
+  "reason": "'partially patched in versions 1.3.4 and 1.3.5'; the range says '1.3.4 and below', but 1.3.5 is also called only partly patched.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-10861",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.1.4",
+  "lastOpen": "2.1.4",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 2.1.4\", open up to and including 2.1.4.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-11632",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.5.4",
+  "lastOpen": "1.5.4",
+  "cause": "not stated",
+  "reason": "\"Partially fixed in version 1.5.4 and fully fixed in version 1.5.5\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-11924",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.13.1",
+  "lastOpen": "3.13.2",
+  "cause": "other",
+  "reason": "'released a patch for this issue in 3.13.1, but inadvertently introduced a REST API endpoint' that hands out valid tokens, 'making this patch ineffective'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-12377",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.12.0",
+  "lastOpen": "1.12.0",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 1.12.0\", open up to and including 1.12.0.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-12499",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "6.6.2",
+  "lastOpen": "6.8",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 6.6.2\" and open up to and including 6.8.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-12705",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.5",
+  "lastOpen": "2.5",
+  "cause": "not stated",
+  "reason": "'up to, and including, 2.5' and 'partially patched in version 2.5'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-12821",
+  "kind": "R",
+  "earlier": "CVE-2025-1305",
+  "failedFix": "",
+  "lastOpen": "0.2.5.9",
+  "cause": "other",
+  "reason": "\"This is due to a reverted fix of CVE-2025-1305\", open in versions 0.2.5.6 to 0.2.5.9.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-13146",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "5.0.4",
+  "lastOpen": "5.0.7",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 5.0.4\" and open up to and including 5.0.7.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-13391",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.9.60",
+  "lastOpen": "4.9.60",
+  "cause": "not stated",
+  "reason": "'up to, and including, 4.9.60' and 'partially patched in version 4.9.60'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-13535",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "5.1.51",
+  "lastOpen": "51.1.38",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 5.1.51\", open up to and including 51.1.38; the number 5.1.51 is copied as written and looks like a typing error in the entry.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-13673",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.9.4",
+  "lastOpen": "3.9.6",
+  "cause": "not stated",
+  "reason": "\"Partially mitigated in versions 3.9.4 and 3.9.6\"; the first of the two is given as failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-13921",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.1.16",
+  "lastOpen": "2.1.16",
+  "cause": "not stated",
+  "reason": "'up to, and including, 2.1.16' and 'partially patched in version 2.1.16'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-14280",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "11.1.5",
+  "lastOpen": "11.1.5",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 11.1.5 and fully patched in version 11.1.5.1\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-14507",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.2.7.0",
+  "lastOpen": "4.2.7.0",
+  "cause": "not stated",
+  "reason": "Open up to and including 4.2.7.0 and \"partially patched in version 4.2.7.0\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-14554",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.5",
+  "lastOpen": "1.5",
+  "cause": "not stated",
+  "reason": "'up to, and including, 1.5' and 'partially patched in version 1.5'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-14795",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2026.1",
+  "lastOpen": "2026.1",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 2026.1\", open up to and including 2026.1.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-14865",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.2.21",
+  "lastOpen": "4.2.24",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 4.2.21\" and open up to and including 4.2.24.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2025-15691",
+  "kind": "A",
+  "earlier": "CVE-2025-12353",
+  "failedFix": "3.6.3",
+  "lastOpen": "",
+  "cause": "one place of several repaired",
+  "reason": "'incomplete fix for CVE-2025-12353: the check added in 3.6.3 covers only one of the three registration paths'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-0740",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.3.25",
+  "lastOpen": "3.3.26",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 3.3.25 and fully patched in version 3.3.27\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-0867",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.0",
+  "lastOpen": "3.0",
+  "cause": "not stated",
+  "reason": "Open up to and including 3.0 and \"partially fixed in version 3.0\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-1321",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.2.18",
+  "lastOpen": "3.2.20",
+  "cause": "not stated",
+  "reason": "'up to, and including, 3.2.20' and 'partially patched in version 3.2.18'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-1336",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.7.5",
+  "lastOpen": "2.7.5",
+  "cause": "not stated",
+  "reason": "\"partially fixed in version 2.7.5 and fully fixed in version 2.7.6\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-1395",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.1.3",
+  "cause": "not stated",
+  "reason": "An \"unescaping routine that reintroduces dangerous characters\" describes the hole itself, not an undone fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-1927",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "12.6",
+  "lastOpen": "12.6",
+  "cause": "not stated",
+  "reason": "'up to, and including, 12.6' and 'partially patched in version 12.6'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-1969",
+  "kind": "A",
+  "earlier": "CVE-2024-13448",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"This is due to an incorrect fix of CVE-2024-13448\", open before 2.38.5.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-2052",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.2.0",
+  "lastOpen": "4.2.2",
+  "cause": "block list with a gap",
+  "reason": "\"Partially patched in version 4.2.0\"; open up to and including 4.2.2 through an \"insufficient blocklist/allowlist that can be bypassed\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-2470",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "2.0.9",
+  "cause": "not stated",
+  "reason": "Only 'may be chained with CVE-2026-2442'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-2594",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "5.0.7",
+  "lastOpen": "5.0.7",
+  "cause": "not stated",
+  "reason": "\"This vulnerability was partially patched in 5.0.7\", open up to and including 5.0.7.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-2839",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "0.9.2.4",
+  "lastOpen": "0.9.2.7",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 0.9.2.4\" and open up to and including 0.9.2.7.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-2993",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.4.11",
+  "lastOpen": "1.4.17",
+  "cause": "other",
+  "reason": "'partially mitigated by a patch in version 1.4.11 that adds a nonce check'; the database query stayed open up to 1.4.17.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-2996",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.6.19",
+  "lastOpen": "1.6.21",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 1.6.19\", open up to and including 1.6.21.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-3178",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.30.3",
+  "lastOpen": "1.32.1",
+  "cause": "not stated",
+  "reason": "\"Partially patched in versions 1.30.3 and 1.32.1\"; the first of the two is given as failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-3243",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.2.5",
+  "lastOpen": "1.2.5",
+  "cause": "not stated",
+  "reason": "'up to, and including, 1.2.5' and 'partially patched in version 1.2.5'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-4060",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.13.18",
+  "lastOpen": "1.13.18",
+  "cause": "one place of several repaired",
+  "reason": "A sanitizer \"was added in version 1.13.18\" but \"is only applied in the AJAX code path\" and not in render-map.php or the template tag; the word partial is not used.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-4610",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "5.9.8.5",
+  "lastOpen": "5.9.9.2",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 5.9.8.5\" and open up to and including 5.9.9.2.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-4782",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.15.2",
+  "lastOpen": "3.15.2",
+  "cause": "not stated",
+  "reason": "'partially patched in version 3.15.2 and fully patched in version 3.15.3'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-5076",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "7.3.1",
+  "cause": "not stated",
+  "reason": "\"Combined with another vulnerability such as SQL Injection (CVE-2026-5073, CVE-2026-5074)\"; only chained.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-5524",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "5.1.3",
+  "lastOpen": "5.1.8",
+  "cause": "block list with a gap",
+  "reason": "\"Partially patched in version 5.1.3\"; open up to and including 5.1.8, the protection \"only blocks .php files specifically\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-5718",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.3.9.7",
+  "lastOpen": "1.3.9.7",
+  "cause": "block list with a gap",
+  "reason": "'partially patched in version 1.3.9.7. A bypass for the patch was separately discovered'; custom blacklist types replace the default denylist.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-6128",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.84",
+  "lastOpen": "2.84",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 2.84\", open up to and including 2.84.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-6293",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.0",
+  "cause": "not stated",
+  "reason": "Missing nonce check and sanitising in version 1.0; no earlier fix is mentioned.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-6692",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "7.0.10",
+  "lastOpen": "7.0.10",
+  "cause": "not stated",
+  "reason": "'partially patched in version 7.0.10 and fully patched in version 7.0.11'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-7693",
+  "kind": "A",
+  "earlier": "CVE-2023-7002",
+  "failedFix": "",
+  "lastOpen": "2.1.5.1",
+  "cause": "one place of several repaired",
+  "reason": "\"This is an incomplete fix of CVE-2023-7002, which patched the same pattern only in the $_POST['url'] path\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-8118",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.7.1059",
+  "cause": "not stated",
+  "reason": "A new file-read hole in a helper \"introduced in version 1.7.1058 as part of the patch for CVE-2026-6229\"; the text does not say that the fix of CVE-2026-6229 was incomplete.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-8145",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.3.8",
+  "lastOpen": "3.0.8",
+  "cause": "not stated",
+  "reason": "'up to, and including, 3.0.8' and 'partially patched in version 2.3.8'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-8442",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "12.6.8",
+  "cause": "not stated",
+  "reason": "\"insufficient path validation\" and missing authorization; no earlier fix is mentioned.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-8760",
+  "kind": "A",
+  "earlier": "CVE-2024-11178",
+  "failedFix": "",
+  "lastOpen": "1.6",
+  "cause": "check on the wrong value or at the wrong moment",
+  "reason": "\"Incomplete fix for CVE-2024-11178\": the lockout check sits only in the OTP-generation branch and \"is never evaluated on the OTP-validation branch\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-9701",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "4.4.2",
+  "cause": "not stated",
+  "reason": "Only 'combined with another vulnerability such as SQL Injection (CVE-2026-9700)'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-10148",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.4.8",
+  "lastOpen": "2.4.9",
+  "cause": "not stated",
+  "reason": "\"partially patched in version 2.4.8\", open up to and including 2.4.9.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-10196",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.23.1",
+  "lastOpen": "1.31.0",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 1.23.1\" and open up to and including 1.31.0.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-10522",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "6.9",
+  "lastOpen": "6.9",
+  "cause": "not stated",
+  "reason": "'Version 6.9 is advertised as resolving this issue, but the fix is incomplete'; no complete version is available.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-10580",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.9.4",
+  "cause": "not stated",
+  "reason": "A logic error in the permission check; no earlier fix is mentioned.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-11962",
+  "kind": "A",
+  "earlier": "CVE-2024-7985",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "one place of several repaired",
+  "reason": "\"Incomplete fix of CVE-2024-7985, which only added file-type validation to the upload operation\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-11974",
+  "kind": "A",
+  "earlier": "CVE-2026-9690",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "one place of several repaired",
+  "reason": "'incomplete fix of CVE-2026-9690, whose patch hardened only one of the affected cloud-storage handlers'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-12081",
+  "kind": "A",
+  "earlier": "CVE-2025-7384",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "one place of several repaired",
+  "reason": "\"incomplete fix of CVE-2025-7384 and CVE-2026-2599, whose deserialization paths were hardened while the entry-editor file-field path was missed\"; both are named equally, the first one is entered.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-12083",
+  "kind": "A",
+  "earlier": "CVE-2024-43333",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "one place of several repaired",
+  "reason": "\"Incomplete fix of CVE-2024-43333 / CVE-2025-24648, which closed the issue for only one of the demotion paths\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-12241",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.46",
+  "lastOpen": "2.51",
+  "cause": "not stated",
+  "reason": "'up to, and including, 2.51' and 'partially patched in version 2.46'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-12434",
+  "kind": "A",
+  "earlier": "CVE-2025-11377",
+  "failedFix": "0.93.0",
+  "lastOpen": "0.95.0",
+  "cause": "not stated",
+  "reason": "\"a bypass of the incomplete fix introduced for CVE-2025-11377 in version 0.93.0\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-12713",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"A code path distinct from the one addressed by CVE-2024-44004\"; the text does not say that the earlier fix left this open.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-13039",
+  "kind": "R",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "4.1.15",
+  "cause": "not stated",
+  "reason": "'represents a regression': 'previously patched but the fix did not persist through subsequent releases'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-13400",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.6.12.2",
+  "cause": "not stated",
+  "reason": "A sanitization-ordering defect in the plugin's normal filter; no earlier security fix is mentioned.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-14158",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.52",
+  "cause": "not stated",
+  "reason": "Missing capability check and \"insufficient sanitization\" before eval(); no earlier fix is mentioned.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-14270",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.3.2",
+  "lastOpen": "2.3.2",
+  "cause": "not stated",
+  "reason": "'up to, and including, 2.3.2' and 'partially fixed in version 2.3.2'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-14943",
+  "kind": "R",
+  "earlier": "CVE-2024-0437",
+  "failedFix": "2.6.7",
+  "lastOpen": "",
+  "cause": "other",
+  "reason": "\"re-introduces a previously-fixed issue (CVE-2024-0437), which was patched in 2.6.7 and regressed in 2.6.8\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-15232",
+  "kind": "A",
+  "earlier": "CVE-2026-9180",
+  "failedFix": "",
+  "lastOpen": "2.4.7",
+  "cause": "one place of several repaired",
+  "reason": "\"Incomplete fix of CVE-2026-9180: the deletion remains reachable on sites using payment confirmation, confirmed through version 2.4.7\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-15290",
+  "kind": "A",
+  "earlier": "CVE-2025-0308",
+  "failedFix": "2.9.2",
+  "lastOpen": "2.10.1",
+  "cause": "not stated",
+  "reason": "'partially patched in version 2.9.2 when initially addressing CVE-2025-0308'; fits A and B, so A.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-15296",
+  "kind": "A",
+  "earlier": "CVE-2024-10227",
+  "failedFix": "",
+  "lastOpen": "3.7.0",
+  "cause": "not stated",
+  "reason": "\"This is a bypass to CVE-2024-10227\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-15451",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "1.5.39",
+  "lastOpen": "1.5.39",
+  "cause": "not stated",
+  "reason": "Open up to and including 1.5.39 and \"partially patched in version 1.5.39\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-16062",
+  "kind": "C",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "'incomplete fix of the ... plugin's earlier object-injection advisories', without a CVE number or the version of that fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-16253",
+  "kind": "A",
+  "earlier": "CVE-2020-36848",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "protection never active or can be switched off",
+  "reason": "\"incomplete fix of CVE-2020-36848, as the protection added at the time never took effect on distributed copies of the plugin\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-16620",
+  "kind": "N",
+  "earlier": "CVE-2025-12115",
+  "failedFix": "2.2.0",
+  "lastOpen": "2.2.4",
+  "cause": "one place of several repaired",
+  "reason": "Rule 9: calls itself distinct from the earlier hole. CVE-2025-12115's \"2.2.0 fix only addressed\" disabled products and \"left the Select-mode allowlist unenforced through 2.2.4\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-18385",
+  "kind": "C",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "4.16.19",
+  "cause": "one place of several repaired",
+  "reason": "'The partial mitigation introduced via strip_shortcodes()' on first and last name 'can be bypassed' through other output paths; no version of that fix and no CVE named.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-19942",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "5.1.1",
+  "cause": "not stated",
+  "reason": "\"insufficient file path validation\"; no earlier fix is mentioned.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-48093",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "2.6",
+  "cause": "not stated",
+  "reason": "\"Distinct from CVE-2026-2512\", which affected custom field values; the text does not say that the earlier fix left this open.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-63030",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "Only 'combined with' CVE-2026-60137; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-76559",
+  "kind": "A",
+  "earlier": "CVE-2026-11397",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"This is an incomplete fix for CVE-2026-11397\", open before 3.9.33.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-77194",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "4.8.1",
+  "lastOpen": "4.8.0",
+  "cause": "not stated",
+  "reason": "\"Partially patched in version 4.8.1\"; the stated range ends at 4.8.0, although a partial patch means 4.8.1 was still partly open.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-77766",
+  "kind": "R",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"scoped correctly in 8.8.1 and the unscoped behaviour was reintroduced in 8.9.1\": a working fix was undone. Reader 2's failedFix 8.8.1 is wrong because \"Versions 8.8.1 to 8.9 are not affected\", so that fix held; the text does not say how the old behaviour came back, so the cause is 'not stated', not 'other'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-78397",
+  "kind": "A",
+  "earlier": "CVE-2025-68600",
+  "failedFix": "7.8.8",
+  "lastOpen": "7.9.5",
+  "cause": "protection never active or can be switched off",
+  "reason": "\"this entry covers 7.8.8 through 7.9.5, where that fix was incomplete\"; the plugin falls back to an unprotected fetch when the safe request is rejected.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-80513",
+  "kind": "A",
+  "earlier": "CVE-2026-49769",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"This is an incomplete fix of CVE-2026-49769\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-81431",
+  "kind": "A",
+  "earlier": "CVE-2026-54807",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "check on the wrong value or at the wrong moment",
+  "reason": "'incomplete fix of CVE-2026-54807'; the permitted-role list is read 'from an arbitrary attacker-controlled post'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-82568",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "2.9.3",
+  "cause": "not stated",
+  "reason": "\"can be combined with CVE-2026-82663\"; only chained.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-82663",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "2.9.5",
+  "cause": "not stated",
+  "reason": "Only \"can be combined with CVE-2026-82568\"; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-82675",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "4.17.0",
+  "cause": "not stated",
+  "reason": "Only 'can be chained with CVE-2026-82676'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-82676",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "4.16.7.2",
+  "cause": "not stated",
+  "reason": "Can satisfy the precondition for \"a separately tracked account-takeover vulnerability (CVE-2026-82675)\"; only chained.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-84098",
+  "kind": "A",
+  "earlier": "CVE-2023-1889",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "one place of several repaired",
+  "reason": "\"Incomplete fix of CVE-2023-1889 / CVE-2023-35052: a separate, unaddressed listing-deletion path allows the same impact\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-85017",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.0.18",
+  "lastOpen": "2.0.19",
+  "cause": "other",
+  "reason": "'A partial fix in the 2.0.18 to 2.0.19 releases raised the privilege required' to editor level; 'fully resolved in 2.0.20'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-89095",
+  "kind": "A",
+  "earlier": "CVE-2023-37888",
+  "failedFix": "",
+  "lastOpen": "2.17.22",
+  "cause": "one place of several repaired",
+  "reason": "The allowlist \"introduced as the fix for CVE-2023-37888 constrains only the template_part_file filename suffix and does not validate the extra_template_path directory component\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-89330",
+  "kind": "R",
+  "earlier": "CVE-2023-5749",
+  "failedFix": "",
+  "lastOpen": "4.6.5",
+  "cause": "other",
+  "reason": "\"This is a regression: the esc_url() wrapper that remediated the equivalent CVE-2023-5749 in version 3.9.2 was removed in version 4.3.0\". Both readers rightly say R; reader 1 is wrong to enter 3.9.2 as failedFix, because the text says that fix worked (\"remediated\") and was only lost later in 4.3.0, so no failed or partial fix version is named.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-91049",
+  "kind": "A",
+  "earlier": "CVE-2026-15446",
+  "failedFix": "8.7.4",
+  "lastOpen": "8.9.0",
+  "cause": "not stated",
+  "reason": "'incomplete fix of CVE-2026-15446: the origin and path restrictions added from 8.7.4 onward were each bypassable'; 8.7.4 through 8.9.0 remain affected.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-92098",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "4.7",
+  "cause": "not stated",
+  "reason": "The last sentence only gives a condition of the attack (\"requires ... a [multistep] form-tag, as the canonicalization introduced in version 4.7 blocks the attack path on non-multistep forms\"). B is wrong because the text never calls that 4.7 change a fix, patch or mitigation of this hole, nor says it was made for security; that 4.7 narrowed the hole is true, but reading it as a failed security fix is an inference, and in doubt the rules say N.",
+  "readers": "settled"
+ },
+ {
+  "id": "CVE-2026-94264",
+  "kind": "A",
+  "earlier": "CVE-2023-5292",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "block list with a gap",
+  "reason": "\"Incomplete fix for CVE-2023-5292, whose deny-list covers only the three HTML wrapper attributes\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-103646",
+  "kind": "A",
+  "earlier": "CVE-2026-75957",
+  "failedFix": "2.15.1",
+  "lastOpen": "2.16.1",
+  "cause": "check on the wrong value or at the wrong moment",
+  "reason": "'not addressed by the 2.15.1 fix for CVE-2026-75957', in 'the releases that fix was expected to cover'; the check normalizes the address differently from the lookup.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-103883",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "2.29.0",
+  "lastOpen": "2.31.0",
+  "cause": "other",
+  "reason": "\"an incomplete fix for a prior vulnerability: the 2.29.0 remediation moved the target email\" into a transient, but the chain \"remains exploitable\"; the version is named, a CVE number is not.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-104763",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.17.1",
+  "cause": "not stated",
+  "reason": "\"Bypass the extension guard introduced in version 1.13.2\"; the guard is not said to be a fix of this hole, neither partial nor incomplete; doubtful, so N.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-107099",
+  "kind": "A",
+  "earlier": "CVE-2026-17585",
+  "failedFix": "1.7.1067",
+  "lastOpen": "",
+  "cause": "one place of several repaired",
+  "reason": "'incomplete fix of CVE-2026-17585, whose 1.7.1067 patch covered only a separate search-based path'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-107320",
+  "kind": "A",
+  "earlier": "CVE-2026-13450",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"This is an incomplete fix of CVE-2026-13450\", open before 8.0.6.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-107712",
+  "kind": "R",
+  "earlier": "CVE-2024-50425",
+  "failedFix": "",
+  "lastOpen": "2.1.0.1",
+  "cause": "other",
+  "reason": "\"This is a regression vulnerability\": the capability check introduced in 2.0.19.11 to 2.0.19.14 to address CVE-2024-50425 \"was removed in version 2.1\". Both readers rightly say R; reader 1 is wrong to enter 2.0.19.11 as failedFix, because the text does not call that fix incomplete, only later removed, and it names a range of versions, not one.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-107750",
+  "kind": "A",
+  "earlier": "CVE-2026-92244",
+  "failedFix": "5.16.2",
+  "lastOpen": "5.16.4",
+  "cause": "check on the wrong value or at the wrong moment",
+  "reason": "'incomplete fix for CVE-2026-92244': the filter introduced in 5.16.2 runs before the trailing decode, so entity-encoded payloads pass.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-109236",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "2.8.2",
+  "cause": "not stated",
+  "reason": "A predictable token and a missing check; the changed table layout in 2.8.2 is not called a fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-109414",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "3.6.0",
+  "lastOpen": "3.6.1",
+  "cause": "one place of several repaired",
+  "reason": "\"Incomplete fix for a previously patched SQL injection (version 3.6.0)\" that left the 'bt' operator branch unpatched; no CVE number is named.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-110727",
+  "kind": "A",
+  "earlier": "CVE-2025-15100",
+  "failedFix": "",
+  "lastOpen": "2.6.10",
+  "cause": "block list with a gap",
+  "reason": "'incomplete fix applied in response to CVE-2025-15100'; the meta-key blacklist only blocks keys beginning with 'wp_'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-110808",
+  "kind": "A",
+  "earlier": "CVE-2026-5193",
+  "failedFix": "6.6.0",
+  "lastOpen": "6.8.7",
+  "cause": "not stated",
+  "reason": "\"incomplete fix of CVE-2026-5193: the role-validation control added in 6.6.0 can be circumvented\", versions 6.6.0 through 6.8.7 remain affected.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-111067",
+  "kind": "A",
+  "earlier": "CVE-2026-108761",
+  "failedFix": "1.26.9",
+  "lastOpen": "",
+  "cause": "one place of several repaired",
+  "reason": "\"Incomplete fix of CVE-2026-108761 in 1.26.9: the fix guards only one of the restore routine's execution paths\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-114422",
+  "kind": "R",
+  "earlier": "CVE-2023-4643",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"regression of CVE-2023-4643, which was fixed in 4.1.3 and reintroduced in 4.1.4\": a working fix was undone. Reader 2's failedFix 4.1.3 is wrong because the text says the hole was \"fixed\" there, not partly or badly; it does not say why the fix was lost in 4.1.4, so the cause is 'not stated', not 'other'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-115243",
+  "kind": "A",
+  "earlier": "CVE-2025-5961",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "check on the wrong value or at the wrong moment",
+  "reason": "\"incomplete fix of CVE-2025-5961, whose extension check was applied to the wrong value\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-115867",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "1.5.5",
+  "cause": "not stated",
+  "reason": "The .htaccess \"mitigation is ineffective on Nginx\", but it is a design feature and not said to be a fix of an earlier hole.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-115870",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "3.2.9",
+  "cause": "not stated",
+  "reason": "Describes decoding after escaping inside the code; no earlier security fix is mentioned.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-116615",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "4.2.6.1",
+  "cause": "not stated",
+  "reason": "The save-time filter can be bypassed, but neither it nor the trust flag of 4.2.6 is called the fix of an earlier hole.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-117589",
+  "kind": "A",
+  "earlier": "CVE-2026-109990",
+  "failedFix": "1.2.5",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"Incomplete fix of CVE-2026-109990, which version 1.2.5 does not fully resolve\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-118057",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "18.5.8",
+  "lastOpen": "22.3.2",
+  "cause": "one place of several repaired",
+  "reason": "'a prior partial fix in version 18.5.8 added esc_html() only to the visible page column'; the range says up to 22.3.2, while the last sentence says 'exploitable through version 22.2.6'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-120515",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "10.3",
+  "cause": "not stated",
+  "reason": "CVE-2026-101357 is only named for the same precondition; no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-120555",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "4.62.0",
+  "cause": "not stated",
+  "reason": "The check from the CVE-2023-3813 fix \"is present and working\"; the text does not call that fix incomplete.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-120676",
+  "kind": "A",
+  "earlier": "CVE-2024-1794",
+  "failedFix": "",
+  "lastOpen": "1.58.4",
+  "cause": "not stated",
+  "reason": "'This vulnerability is an incomplete fix for CVE-2024-1794'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-121153",
+  "kind": "N",
+  "earlier": "CVE-2024-10957",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "one place of several repaired",
+  "reason": "Rule 9: calls itself distinct from the earlier hole. Called distinct from CVE-2024-10957, but \"whose fix restricted the unserialize call but left this path in place\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-123122",
+  "kind": "R",
+  "earlier": "CVE-2025-4212",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"This is a regression of CVE-2025-4212, reintroduced in 2.4.0\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-123129",
+  "kind": "A",
+  "earlier": "CVE-2026-34898",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "'due to an incomplete fix of CVE-2026-34898'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-130636",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "2.7.0",
+  "cause": "not stated",
+  "reason": "The .htaccess mitigation is \"ineffective on nginx, IIS\", but it is not said to be the fix of an earlier hole and no version is named for it.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-132055",
+  "kind": "A",
+  "earlier": "CVE-2023-6226",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "protection never active or can be switched off",
+  "reason": "\"Incomplete fix of CVE-2023-6226\"; the blocking setting takes effect only \"once such a user opens the admin dashboard\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-135422",
+  "kind": "A",
+  "earlier": "CVE-2023-30784",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "'due to an incomplete fix of CVE-2023-30784'.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-136240",
+  "kind": "B",
+  "earlier": "",
+  "failedFix": "7.2.0",
+  "lastOpen": "7.2.0",
+  "cause": "one place of several repaired",
+  "reason": "\"The incomplete remediation in version 7.2.0 applied escape_pdf_note() only to the customer_note path; the billing address path ... remains unpatched\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-146977",
+  "kind": "A",
+  "earlier": "CVE-2024-1386",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"This is due to an incomplete fix of CVE-2024-1386\".",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-147781",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "5.17.3",
+  "cause": "not stated",
+  "reason": "Doubtful, so N: the host blocklist of 5.17.1 was 'to prevent SSRF', another kind of hole, and the text does not call it a fix of this file-reading hole.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-147809",
+  "kind": "N",
+  "earlier": "",
+  "failedFix": "",
+  "lastOpen": "",
+  "cause": "not stated",
+  "reason": "\"shares its root cause with CVE-2026-80518\"; only compared, no failed fix.",
+  "readers": "agree"
+ },
+ {
+  "id": "CVE-2026-148666",
+  "kind": "A",
+  "earlier": "CVE-2026-11363",
+  "failedFix": "",
+  "lastOpen": "3.15.5",
+  "cause": "one place of several repaired",
+  "reason": "\"The fix for CVE-2026-11363 restricts the first deserialization\" only; a crafted file with nested serialized strings \"bypasses the fix\" at the second one.",
+  "readers": "agree"
+ }
+]
