@@ -2,7 +2,7 @@
 
 Security fixes for WordPress plugins and themes that the public registers call incomplete, and how long it took until the complete one.
 
-**The study:** https://vigilwp.ca/en/wordpress-second-fix/ (in French: https://vigilwp.ca/correctifs-wordpress-incomplets/)
+**The study:** https://vigilwp.ca/en/wordpress-second-fix (in French: https://vigilwp.ca/correctifs-wordpress-incomplets)
 
 | What we counted | |
 |---|---|
